@@ -1,0 +1,41 @@
+# ============================================================
+# xAI_project — Requirements
+# Explainable AI Framework for Credit Card Fraud Detection
+# Paper: Ali, R. — Glasgow Caledonian University
+# ============================================================
+
+# Core ML / DL
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.4.2
+xgboost==2.0.3
+lightgbm==4.3.0
+catboost==1.2.5
+torch==2.3.0
+pytorch-tabnet==4.1.0
+tensorflow==2.16.1
+keras==3.3.3
+
+# Hyperparameter Optimisation
+optuna==3.6.1
+
+# Explainability
+shap==0.45.1
+alibi==0.9.5
+lime==0.2.0.1
+
+# Imbalanced Data
+imbalanced-learn==0.12.3
+
+# Visualisation
+matplotlib==3.9.0
+seaborn==0.13.2
+
+# Data download & utilities
+kaggle==1.6.14
+requests==2.32.3
+tqdm==4.66.4
+joblib==1.4.2
+
+# Reporting
+fpdf2==2.7.9
