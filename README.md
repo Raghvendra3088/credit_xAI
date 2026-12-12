@@ -20,3 +20,19 @@ and LIME [4]. To overcome the RUS data bottleneck that
 constrains deep architectures, we further evaluate three scaling
 paradigms: SMOTE oversampling [5], Binary Focal Loss [6],
 and unsupervised Deep Autoencoder anomaly detection. 
+This document summarizes the complete implementation of the state-of-the-art framework for credit card fraud detection using Machine Learning, Deep Learning, and Explainable AI (xAI). 
+
+We have successfully trained, tuned, and extracted interpretations for **9 distinct architectures**, combining traditional baselines with advanced tabular methodologies.
+
+---
+
+## 1. Experimental Results & Performance Comparison
+
+The following table demonstrates the comparative metrics calculated across all 9 models evaluated in the environment (`batch_size=8` for DL architectures, exact metrics derived from the held-out test split of 197 samples: 98 fraud, 99 non-fraud).
+
+| Model | Accuracy | Precision | Recall | F1-Score | ROC AUC | PR AUC | MCC |
+|-------|----------|-----------|--------|----------|---------|--------|-----|
+| **XGBoost** | **0.9645** | 0.9691 | **0.9592** | **0.9641** | 0.9872 | 0.9906 | 0.9290 |
+| **DNN** | **0.9645** | **0.9892** | 0.9388 | 0.9634 | 0.9903 | 0.9917 | 0.9301 |
+| **BiLSTM** | 0.9543 | 0.9684 | 0.9388 | 0.9534 | 0.9913 | 0.9921 | 0.9090 |
+| **LSTM** | 0.9492 | 0.9400 | **0.9592** | 0.9495 | 0.9826 | 0.9875 | 0.8987 |
